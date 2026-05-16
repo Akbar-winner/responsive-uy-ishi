@@ -1,0 +1,85 @@
+.section-wrapper{
+    background-color: var(--ochyashil);
+    height: 70vh;
+    margin-top: 20px;
+}
+h1{
+    font-size: 50px;
+    color: var(--yashil);
+}
+.title{
+    font-weight: 500;
+}
+.text{
+    opacity: 0.8;
+}
+.registratsiya{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+.regist{
+    width: 250px;
+    height: 50px;
+    background-color: var(--yashil);
+    font-size: 15px;
+    color: white;
+    border: none;
+    transition: all 150ms ease;
+}
+.regist:hover{
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    transition: all 150ms ease;
+}
+.podrobno{
+    width: 250px;
+    height: 50px;
+    background-color: transparent;
+    color: #55A630;
+    border: solid 2px #55A630;
+    transition: all 150ms ease;
+}
+.podrobno:hover{
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    transition: all 150ms ease;
+}
+.right-div{
+    padding: 70px 0px 135px;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    gap: 13px;
+}
+.flex-between{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.womens{
+    width: 600px;
+}
+button{
+    cursor: pointer;
+}
+.result{
+    color: var(--yashil);
+    font-size: 40px;
+    font-weight: 700;
+}
+.title-text{
+    font-size: 17px;
+    opacity: 0.7;
+}
+.list-cards{
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px 0px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    position: relative;
+    bottom: 30px;
+}

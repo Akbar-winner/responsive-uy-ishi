@@ -1,0 +1,35 @@
+.section-biz{
+    margin-top: 170px;
+}
+.two-womens{
+    width: 500px;
+    height: 550px;
+}
+.o-nas{
+    font-size: 22px;
+    opacity: 0.6;
+}
+.right-text{
+    font-size: 25px;
+    font-weight: 800;
+    margin-top: 30px;
+}
+.valmari{
+    color: var(--yashil);
+}
+.left-text-div{
+    width: 400px;
+}
+.markaz{
+    opacity: 0.8;
+}
+.list-izoh{
+    font-size: 20px;
+    opacity: 0.8;
+    margin-top: 50px;
+}
+.twice-element{
+    display: flex;
+    align-items: center;
+    gap: 200px;
+}

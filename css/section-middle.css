@@ -1,0 +1,164 @@
+.section-middle{
+    margin-top: 300px;
+}
+.title-kurs{
+    font-size: 30px;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 80px;
+}
+.card{
+    width: 361px;
+    height: 584px;
+}
+.offline{
+    width: 166px;
+    height: 39px;
+    border-radius: 9px;
+    border: none;
+    background-color: var(--toqkok);
+    font-size: 17px;
+    color: white;
+    margin-top: 13px;
+}
+.online{
+    width: 166px;
+    height: 39px;
+    border-radius: 9px;
+    border: none;
+    background-color: var(--yashil);
+    font-size: 17px;
+    color: white;
+    margin-top: 13px;
+}
+.master-klass{
+    width: 166px;
+    height: 39px;
+    border-radius: 9px;
+    border: none;
+    background-color: var(--goluboy);
+    font-size: 17px;
+    color: white;
+    margin-top: 13px;
+}
+.chiziq{
+    width: 3px;
+    height: 104px;
+    background-color: var(--toqkok);
+}
+.chiziq-second{
+    width: 3px;
+    height: 104px;
+    background-color: var(--yashil);
+}
+.chiziq-third{
+    width: 3px;
+    height: 104px;
+    background-color: var(--goluboy);
+}
+.box-text{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 10px;
+}
+.qisqa{
+    opacity: 0.6;
+}
+.registor{
+    width: 320px;
+    height: 50px;
+    border: none;
+    background-color: var(--toqkok);
+    color: white;
+    font-size: 18px;
+}
+.registor-second{
+    width: 320px;
+    height: 50px;
+    border: none;
+    background-color: var(--yashil);
+    color: white;
+    font-size: 18px;
+}
+.registor-third{
+    width: 320px;
+    height: 50px;
+    border: none;
+    background-color: var(--goluboy);
+    color: white;
+    font-size: 18px;
+}
+.then-podrobno{
+    width: 320px;
+    height: 50px;
+    border: none;
+    color: var(--toqkok);
+    font-size: 18px;
+    font-weight: 500;
+}
+.then-podrobno-second{
+    width: 320px;
+    height: 50px;
+    border: none;
+    color: var(--yashil);
+    font-size: 18px;
+    font-weight: 500;
+}
+.then-podrobno-third{
+    width: 320px;
+    height: 50px;
+    border: none;
+    color: var(--goluboy);
+    font-size: 18px;
+    font-weight: 500;
+}
+.title-erkin{
+    font-size: 18px;
+    opacity: 0.6;
+    margin-top: 50px;
+}
+.right-list{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.texnika{
+    font-size: 30px;
+    font-weight: 600;
+    color: var(--toqkok);
+}
+.mezon{
+    font-size: 30px;
+    font-weight: 600;
+    color: var(--yashil);
+}
+.yangi{
+    font-size: 30px;
+    font-weight: 600;
+    color: var(--goluboy);
+}
+.kurs{
+    opacity: 0.6;
+    font-size: 17px;
+}
+.title-may{
+    font-size: 18px;
+    opacity: 0.6;
+    margin-top: 25px;
+    font-weight: 600;
+}
+.two-btn{
+    margin-top: 20px;
+}
+.div-cards{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.doiralar{
+    display: flex;
+    margin: 0 auto;
+    margin-top: 70px;
+    width: 150px;
+}
